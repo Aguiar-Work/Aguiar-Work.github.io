@@ -554,3 +554,72 @@ h1 span,
         width: 100%
     }
 }
+
+@media print {
+
+    /* Configuração da página */
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+
+    /* Esconde tudo da página */
+    body * {
+        visibility: hidden !important;
+    }
+
+    /* Mantém visível somente o currículo */
+    .cv,
+    .cv * {
+        visibility: visible !important;
+    }
+
+    /* Posiciona o currículo no início da página */
+    .cv {
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        color: #000000 !important;
+        box-shadow: none !important;
+        border: none !important;
+    }
+
+    /* Remove elementos que não devem aparecer */
+    .no-print,
+    header,
+    footer,
+    .hero,
+    .nav {
+        display: none !important;
+    }
+
+    /* Evita que os textos sejam cortados */
+    .cv-section,
+    .cv-item {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    /* Ajustes visuais para impressão */
+    .cv h2,
+    .cv h3,
+    .cv p,
+    .cv span,
+    .cv b,
+    .cv a {
+        color: #000000 !important;
+    }
+
+    .cv a {
+        text-decoration: none !important;
+    }
+
+    .cv .tags span {
+        border: 1px solid #999 !important;
+        background: #ffffff !important;
+    }
+}
