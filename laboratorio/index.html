@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090d18">
+    <meta name="description" content="Laboratório de Desenvolvimento — Portfólio de Eduardo Aguiar">
+    <title>Laboratório de Desenvolvimento | Eduardo Aguiar</title>
+    <link rel="stylesheet" href="laboratorio.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="nav container" aria-label="Navegação principal">
+            <a class="brand" href="../index.html"><span class="brand-mark">EA</span><span>Eduardo Aguiar</span></a>
+            <button class="menu-toggle" aria-expanded="false" aria-label="Abrir menu">MENU</button>
+            <div class="nav-links">
+                <a class="home-link" href="../index.html">Voltar ao início</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero container">
+            <p class="eyebrow">04 / ESTUDOS E EXPERIMENTOS</p>
+            <h1>Laboratório de <span>desenvolvimento</span></h1>
+            <p class="lead">Onde os estudos se transformam em prática: um espaço para acompanhar experimentos, organizar
+                aprendizados e documentar a evolução técnica.</p>
+        </section>
+        <div class="container">
+            <section class="section">
+                <div class="section-heading">
+                    <p class="eyebrow">PROCESSO DE APRENDIZADO</p>
+                    <h2>Meu laboratório de desenvolvimento</h2>
+                    <p>Um espaço para registrar estudos, experimentos, desafios técnicos e próximos passos. Os tópicos
+                        abaixo refletem as áreas e tecnologias que aparecem no portfólio atual.</p>
+                </div>
+                <div class="grid">
+                    <article class="card">
+                        <div class="card-kicker">01 / FRONT-END</div>
+                        <h3>Desenvolvimento Web</h3>
+                        <p>Prática com estruturação de páginas, estilização visual e interatividade no navegador.</p>
+                        <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+                    </article>
+                    <article class="card">
+                        <div class="card-kicker">02 / PROGRAMAÇÃO</div>
+                        <h3>Lógica e Python</h3>
+                        <p>Exercícios e aplicações para trabalhar entradas, operações, condições e organização de
+                            código.</p>
+                        <div class="tags"><span>Python</span><span>Lógica</span><span>IA aplicada</span></div>
+                    </article>
+                    <article class="card">
+                        <div class="card-kicker">03 / DADOS</div>
+                        <h3>Banco de dados</h3>
+                        <p>Estudo de instruções SQL, consultas e fundamentos de bancos relacionais.</p>
+                        <div class="tags"><span>SQL</span><span>SQLite</span><span>MySQL</span><span>PostgreSQL</span>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-kicker">04 / SUPORTE</div>
+                        <h3>Infraestrutura e suporte</h3>
+                        <p>Experiência prática com atendimento técnico, manutenção, configuração e resolução de
+                            problemas de informática.</p>
+                        <div class="tags"><span>Hardware</span><span>Software</span><span>Backup</span></div>
+                    </article>
+                    <article class="card">
+                        <div class="card-kicker">05 / INTELIGÊNCIA ARTIFICIAL</div>
+                        <h3>IA como ferramenta</h3>
+                        <p>Uso de ferramentas de IA para apoiar aprendizado, produtividade e exploração de soluções,
+                            conforme descrito no perfil.</p>
+                        <div class="tags"><span>IA</span><span>Aprendizado contínuo</span></div>
+                    </article>
+                    <article class="card">
+                        <div class="card-kicker">06 / PRÁTICA</div>
+                        <h3>Projetos publicados</h3>
+                        <p>O laboratório se conecta aos projetos práticos já apresentados na galeria, com links para os
+                            respectivos repositórios.</p><a class="btn" href="../galeria/">Abrir galeria ↗</a>
+                    </article>
+                </div>
+            </section>
+            <section class="section">
+                <div class="section-heading">
+                    <p class="eyebrow">CHECKLIST PESSOAL</p>
+                    <h2>Trilha de evolução</h2>
+                    <p>Marque os tópicos conforme for avançando. A seleção fica salva neste navegador.</p>
+                </div>
+                <div class="panel checklist">
+                    <label><input type="checkbox" data-task="html"> Revisar estrutura semântica HTML</label>
+                    <label><input type="checkbox" data-task="css"> Praticar responsividade e acessibilidade CSS</label>
+                    <label><input type="checkbox" data-task="js"> Criar e validar interações com JavaScript</label>
+                    <label><input type="checkbox" data-task="python"> Desenvolver exercícios de lógica com
+                        Python</label>
+                    <label><input type="checkbox" data-task="sql"> Praticar consultas e instruções SQL</label>
+                    <label><input type="checkbox" data-task="readme"> Documentar projetos e instruções de uso no
+                        GitHub</label>
+                    <div class="progress-track"><span id="progressFill"></span></div>
+                    <p id="progressText" aria-live="polite">0 de 6 tópicos marcados</p>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer container"><a class="brand" href="../index.html"><span
+                class="brand-mark">EA</span><span>Eduardo Aguiar</span></a>
+        <span>© <span data-year></span> · Portfólio profissional</span><a href="../index.html">Voltar ao início ↑</a>
+    </footer>
+    <script src="laboratorio.js" defer></script>
+</body>
+
+</html>

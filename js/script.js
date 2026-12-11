@@ -5,10 +5,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const presentationVideo = document.querySelector(".presentation-video");
   const presentationStatus = document.querySelector(".presentation-status");
 
-  // Atualiza o ano automaticamente no rodapé.
+
   if (currentYear) currentYear.textContent = new Date().getFullYear();
 
-  // Atualiza o status do vídeo sem interferir nos controles nativos.
+
   if (presentationVideo && presentationStatus) {
     const statusLabel = presentationStatus.querySelector(".presentation-status-label");
     const updateStatus = (value) => { if (statusLabel) statusLabel.textContent = value; };
@@ -17,7 +17,6 @@ document.addEventListener("DOMContentLoaded", () => {
     presentationVideo.addEventListener("ended", () => updateStatus("PLAYBACK_COMPLETE"));
   }
 
-  // Abre e fecha o menu em telas menores.
   if (menuToggle && navLinks) {
     menuToggle.addEventListener("click", () => {
       const isOpen = navLinks.classList.toggle("open");
@@ -43,7 +42,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Revela elementos conforme entram na área visível da tela.
   const revealElements = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
     const observer = new IntersectionObserver((entries, currentObserver) => {
