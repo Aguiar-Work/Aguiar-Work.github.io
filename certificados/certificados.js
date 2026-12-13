@@ -1,31 +1,35 @@
-const toggle = document.querySelector('.menu-toggle');
-const links = document.querySelector('.nav-links');
+// Navegação responsiva: abre/fecha, fecha ao navegar, clicar fora ou pressionar Escape.
+document.addEventListener("DOMContentLoaded", () => {
+  const toggle = document.getElementById("menuToggle");
+  const links = document.getElementById("navLinks");
+  if (!toggle || !links) return;
 
-if (toggle && links) {
+  const closeMenu = () => {
+    links.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-label", "Abrir menu");
+  };
 
-  toggle.addEventListener('click', () => {
-
-    const opened = links.classList.toggle('open');
-
-    toggle.setAttribute('aria-expanded', String(opened));
-
+  toggle.addEventListener("click", () => {
+    const opened = links.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", String(opened));
+    toggle.setAttribute("aria-label", opened ? "Fechar menu" : "Abrir menu");
   });
 
-  // Fecha o menu quando um link é selecionado.
-  links.querySelectorAll('a').forEach(link => {
-
-    link.addEventListener('click', () => {
-
-      links.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
-
-    });
-
+  links.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", closeMenu);
   });
 
-}
+  document.addEventListener("click", event => {
+    if (!links.contains(event.target) && !toggle.contains(event.target)) {
+      closeMenu();
+    }
+  });
 
-
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") closeMenu();
+  });
+});
 
 document.querySelectorAll('[data-year]').forEach(element => {
 

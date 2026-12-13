@@ -14,10 +14,26 @@
 
     <header class="header">
         <nav class="nav container" aria-label="Navegação principal">
-            <a class="brand" href="../index.html"><span class="brand-mark">EA</span><span>Eduardo Aguiar</span></a>
-            <button class="menu-toggle" aria-expanded="false" aria-label="Abrir menu">MENU</button>
-            <div class="nav-links">
-                <a class="home-link" href="../index.html">Voltar ao início</a>
+            <a class="brand" href="../index.html" aria-label="Eduardo Aguiar, página inicial">
+                <span class="brand-mark">EA</span>
+                <span>Eduardo Aguiar</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <div class="hero-socials nav-socials" aria-label="Perfis profissionais">
+                    <a href="https://x.com/AguiarWork" target="_blank" rel="noopener noreferrer">X <span
+                            aria-hidden="true">↗</span></a>
+                    <a href="https://www.linkedin.com/in/aguiarwork/" target="_blank" rel="noopener noreferrer">LinkedIn
+                        <span aria-hidden="true">↗</span></a>
+                    <a href="https://www.instagram.com/aguiar.work" target="_blank" rel="noopener noreferrer">Instagram
+                        <span aria-hidden="true">↗</span></a>
+                </div>
+                <a class="home-link" href="../index.html"><span aria-hidden="true">←</span> Voltar ao início</a>
             </div>
         </nav>
     </header>
