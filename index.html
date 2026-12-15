@@ -14,12 +14,9 @@
     href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
 </head>
 
 <body>
-
-
   <div class="background-grid" aria-hidden="true"></div>
   <header class="site-header">
     <nav class="nav container" aria-label="Navegação principal">
@@ -28,14 +25,6 @@
       <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"
         aria-controls="navLinks"><span></span><span></span><span></span></button>
       <div class="nav-links" id="navLinks">
-        <div class="nav-socials" aria-label="Perfis profissionais">
-          <a href="https://x.com/AguiarWork" target="_blank" rel="noopener noreferrer">X <span
-              aria-hidden="true">↗</span></a>
-          <a href="https://www.linkedin.com/in/aguiarwork/" target="_blank" rel="noopener noreferrer">LinkedIn <span
-              aria-hidden="true">↗</span></a>
-          <a href="https://www.instagram.com/aguiar.work" target="_blank" rel="noopener noreferrer">Instagram <span
-              aria-hidden="true">↗</span></a>
-        </div>
         <a href="#inicio">Página inicial</a>
         <a href="laboratorio/">Evolução</a>
         <a href="demonstracoes/">Proj. Testes</a>
@@ -124,7 +113,6 @@
         <div class="floating-chip chip-html"><b>SQL</b><span>Banco de dados</span></div>
         <div class="floating-chip chip-code"><span class="chip-icon">{ }</span><span>Código com propósito</span></div>
       </div>
-
     </section>
 
     <section class="section container video-section" id="video-apresentacao">
@@ -158,8 +146,6 @@
       </div>
     </section>
 
-
-
     <section class="section container" id="habilidades">
       <div class="section-heading reveal">
         <p class="eyebrow">02 / COMPETÊNCIAS</p>
@@ -185,7 +171,7 @@
           <div class="skill-icon">DB</div>
           <h3>Banco de dados</h3>
           <p>Fundamentos de banco de dados, consultas e administração.</p>
-          <div class="tags"><span>SQL</span><span>SQL Oracle</span><span>Postgreesql</span><span>MySQL</span></div>
+          <div class="tags"><span>SQL</span><span>SQL Oracle</span><span>PostgreSQL</span><span>MySQL</span></div>
         </article>
         <article class="skill-card reveal">
           <div class="skill-icon">IT</div>
@@ -257,10 +243,7 @@
                 Conhecendo as instruções SQL
               </h4>
               <p>Alura - 8h</p>
-
-
             </article>
-
           </div>
         </div>
 
@@ -424,7 +407,6 @@
       </div>
     </section>
 
-
     <section class="contact-section section" id="recrutadores">
       <div class="container contact-inner reveal">
         <p class="eyebrow">05 / Aos Recrutadores</p>
@@ -460,7 +442,12 @@
         <div class="contact-links">
           <a href="https://www.linkedin.com/in/aguiarwork/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
           <a href="mailto:AGUIAR.WORK@GMAIL.COM?subject=Oportunidade%20profissional">Enviar e-mail ↗</a>
+          <a href="https://x.com/AguiarWork" target="_blank" rel="noopener noreferrer">X <span
+              aria-hidden="true">↗</span></a>
+          <a href="https://www.instagram.com/aguiar.work" target="_blank" rel="noopener noreferrer">Instagram <span
+              aria-hidden="true">↗</span></a>
         </div>
+
       </div>
     </section>
   </main>
@@ -468,10 +455,11 @@
   <footer class="footer container"><a class="brand" href="#inicio"><span class="brand-mark">EA</span><span>Eduardo
         Aguiar<span class="accent"></span></span></a>
     <p></span>Criado por Eduardo Aguiar · Todos os direitos reservados © <span id="currentYear"></span></p><a
-      href="#inicio">Voltar ao
-      topo
-      ↑</a>
+      href="#inicio">Voltar ao topo ↑</a>
   </footer>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/script.js" defer></script>
 </body>
 
 </html>

@@ -11,24 +11,24 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (presentationVideo && presentationStatus) {
     const statusLabel = presentationStatus.querySelector(".presentation-status-label");
-    const updateStatus = (value) => { if (statusLabel) statusLabel.textContent = value; };
-    presentationVideo.addEventListener("play", () => updateStatus("PLAYING"));
-    presentationVideo.addEventListener("pause", () => { if (!presentationVideo.ended) updateStatus("PAUSED"); });
-    presentationVideo.addEventListener("ended", () => updateStatus("PLAYBACK_COMPLETE"));
+    const updateStatus = (pt, en, es) => { if (statusLabel) window.portfolioSetText(statusLabel, pt, en, es); };
+    presentationVideo.addEventListener("play", () => updateStatus("PLAYING", "PLAYING", "REPRODUCIENDO"));
+    presentationVideo.addEventListener("pause", () => { if (!presentationVideo.ended) updateStatus("PAUSED", "PAUSED", "EN PAUSA"); });
+    presentationVideo.addEventListener("ended", () => updateStatus("PLAYBACK_COMPLETE", "PLAYBACK COMPLETE", "REPRODUCCIÓN COMPLETADA"));
   }
 
   if (menuToggle && navLinks) {
     menuToggle.addEventListener("click", () => {
       const isOpen = navLinks.classList.toggle("open");
       menuToggle.setAttribute("aria-expanded", String(isOpen));
-      menuToggle.setAttribute("aria-label", isOpen ? "Fechar menu" : "Abrir menu");
+      menuToggle.setAttribute("aria-label", isOpen ? window.portfolioText("Fechar menu", "Close menu", "Cerrar menú") : window.portfolioText("Abrir menu", "Open menu", "Abrir menú"));
     });
 
     navLinks.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
         navLinks.classList.remove("open");
         menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Abrir menu");
+        menuToggle.setAttribute("aria-label", window.portfolioText("Abrir menu", "Open menu", "Abrir menú"));
       });
     });
 
@@ -37,7 +37,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!clickedInside && navLinks.classList.contains("open")) {
         navLinks.classList.remove("open");
         menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Abrir menu");
+        menuToggle.setAttribute("aria-label", window.portfolioText("Abrir menu", "Open menu", "Abrir menú"));
       }
     });
   }

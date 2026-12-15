@@ -7,13 +7,13 @@ document.addEventListener("DOMContentLoaded", () => {
     const closeMenu = () => {
         links.classList.remove("open");
         toggle.setAttribute("aria-expanded", "false");
-        toggle.setAttribute("aria-label", "Abrir menu");
+        toggle.setAttribute("aria-label", window.portfolioText("Abrir menu", "Open menu", "Abrir menú"));
     };
 
     toggle.addEventListener("click", () => {
         const opened = links.classList.toggle("open");
         toggle.setAttribute("aria-expanded", String(opened));
-        toggle.setAttribute("aria-label", opened ? "Fechar menu" : "Abrir menu");
+        toggle.setAttribute("aria-label", opened ? window.portfolioText("Fechar menu", "Close menu", "Cerrar menú") : window.portfolioText("Abrir menu", "Open menu", "Abrir menú"));
     });
 
     links.querySelectorAll("a").forEach(link => {
